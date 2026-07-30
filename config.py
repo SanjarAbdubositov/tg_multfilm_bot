@@ -1,8 +1,12 @@
 # config.py
 # Bu yerga o'z ma'lumotlaringizni kiriting
 
+import os
+
 # @BotFather dan olingan bot tokeni
-BOT_TOKEN = "8909251214:AAFWyG0wXZC7e5Zdqgg_WDkH9X2B2yfXmQA"
+# Render'da: Environment -> Add Environment Variable -> BOT_TOKEN = sizning tokeningiz
+# Lokal kompyuterda ishlatish uchun fallback sifatida eski token qoldirildi
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8909251214:AAFWyG0wXZC7e5Zdqgg_WDkH9X2B2yfXmQA")
 
 # Admin(lar)ning Telegram ID raqami(lari)
 # ID ni bilish uchun @userinfobot ga /start bosing
